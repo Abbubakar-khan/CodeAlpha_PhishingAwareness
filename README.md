@@ -1,29 +1,28 @@
-# CodeAlpha Phishing Awareness Training
+# CodeAlpha Cyber Security — Task 2: Phishing Awareness Training
 
-A phishing awareness training project completed as part of the **CodeAlpha Cyber Security Internship**.
+**Author:** Muhammad Abbubakar · Rustam, Mardan, Pakistan
 
-## Overview
+I made this 12-slide presentation (`Phishing-Awareness-Training-CodeAlpha.pdf`)
+for the people I meet every day — students, parents, small shop owners —
+not only for IT staff. In our area most scams do not come by email. They
+come on WhatsApp and SMS: a fake prize, an Easypaisa account "blocked"
+message, a parcel fee of a few hundred rupees. So those are the examples
+I used.
 
-Phishing remains one of the most common ways attackers gain unauthorized access to accounts and sensitive information. This project presents practical phishing awareness training designed to help users recognize suspicious messages, avoid common social-engineering traps, and respond safely when they encounter a potential phishing attempt.
+## What is inside
 
-## Repository Contents
+- Why a single careless click is enough for an attacker
+- The common types: email, SMS, calls, WhatsApp, fake login pages
+- One WhatsApp prize scam taken apart line by line
+- 7 red flags anyone can check in about 30 seconds
+- The pressure tricks: authority, fear, greed, curiosity
+- My 5-step habit — stop, check, verify, never share, report
+- Simple protection habits for shops and small teams
+- What to do if you already clicked (act fast, no shame in it)
+- A 5-question quiz with answers, so people can test themselves
 
-- `Phishing-Awareness-Training-CodeAlpha.pdf` — The complete phishing awareness training document.
+## The one rule I repeat everywhere
 
-## Key Takeaways
-
-- Verify the sender's email address and be cautious of unexpected messages.
-- Inspect links carefully before clicking, especially when a message creates urgency.
-- Never share passwords, one-time codes, or sensitive personal information in response to unsolicited requests.
-- Be wary of unexpected attachments and requests to bypass normal security procedures.
-- Report suspected phishing messages through the appropriate channel instead of replying to the sender.
-
-## Purpose
-
-The goal of this project is to strengthen security awareness and promote safer online behavior through clear, practical guidance on identifying and handling phishing attacks.
-
-## Author
-
-**Muhammad Abbubakar**
-
-CodeAlpha Cyber Security Internship
+No real bank, and no Easypaisa or JazzCash team, will ever ask for your
+OTP or password. Not on a call. Not on WhatsApp. Not ever. If somebody
+asks, that person is the scam.
